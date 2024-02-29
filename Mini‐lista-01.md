@@ -1,5 +1,3 @@
-## Mini-lista 01
-
 1) (a) 
 
 ![image](https://github.com/enzobernal/projeto_e_analise_II/assets/144608781/fb963587-67a7-49ae-811d-3afe3e9202b4)
